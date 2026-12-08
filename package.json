@@ -6,15 +6,15 @@
 		"svelte",
 		"utilities"
 	],
-	"homepage": "https://github.com/mattpilott/kitto#readme",
+	"homepage": "https://github.com/kitto/kitto#readme",
 	"bugs": {
-		"url": "https://github.com/mattpilott/kitto/issues"
+		"url": "https://github.com/kitto/kitto/issues"
 	},
 	"license": "MIT",
 	"author": "Matt Pilott",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/mattpilott/kitto.git"
+		"url": "git+https://github.com/kitto/kitto.git"
 	},
 	"files": [
 		"dist",
