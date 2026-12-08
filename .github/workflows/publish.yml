@@ -26,11 +26,11 @@ jobs:
            with:
               bun-version: latest
 
-         # trusted publishing needs npm 11.5.1 or later, which Node 24 brings
+         # bun publish has no trusted publishing, so npm does it: 11.5.1 or later, which Node 26 brings
          - name: Install Node
            uses: actions/setup-node@v5
            with:
-              node-version: 24
+              node-version: 26
 
          - name: Install dependencies
            run: bun install --frozen-lockfile
