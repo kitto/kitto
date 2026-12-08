@@ -35,6 +35,7 @@ export { gen_id } from './string/gen_id/index.js'
 export { gen_id as genID } from './string/gen_id/index.js'
 
 // Utility modules
+export { json } from './utility/json/index.js'
 export { latch } from './utility/latch/index.js'
 export type { Jar, JarOptions, Latched, LatchOptions, LatchSpec } from './utility/latch/index.js'
 export { query } from './utility/query/index.js'
